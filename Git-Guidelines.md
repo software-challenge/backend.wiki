@@ -8,3 +8,5 @@ Branches, die eingemergt wurden, direkt löschen, um Chaos zu vermeiden. Dafür 
 ```
 git push -d origin branchname
 ```
+
+Wir haben uns dazu entschieden, auf feature-branches so chaotisch wie wir wollen zu mergen und committen, da diese dann per squash in master zurückgemerged werden. So bleibt am Ende alles übersichtlich.
