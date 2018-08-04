@@ -4,4 +4,4 @@
 ### Development
 [[Tools]]  
 [[Git Grundlagen]]  
-[[Git Tipps]]
+[[Git Guidelines]]
