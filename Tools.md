@@ -1,1 +1,1 @@
-Altes wiki(Authentifizierung nötig): http://nil.mip.informatik.uni-kiel.de:8090
+Altes wiki(Authentifizierung nötig): http://nil.mip.informatik.uni-kiel.de:8090/display/SC/Software+Challenge
